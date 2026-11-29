@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_utc": "2026-11-29T11:00:33Z",
+  "generated_utc": "2026-11-29T11:15:31Z",
   "horizon_min": 60,
   "vahi_p90_all_mins": 89,
   "vahi_qly_label": "Q4 2026",
@@ -8,82 +8,82 @@
     {
       "site": "Angliss Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-11-29T11:00:05Z",
-      "waiting_count": 10,
-      "treating_count": 20,
-      "current_wait_min": 47.0,
-      "max_wait_min": 131,
-      "predicted_wait_min": 47.3,
-      "wait_momentum": 39.0,
-      "confidence": 0.582,
+      "latest_obs_utc": "2026-11-29T11:15:05Z",
+      "waiting_count": 12,
+      "treating_count": 19,
+      "current_wait_min": 26.0,
+      "max_wait_min": 162,
+      "predicted_wait_min": 27.5,
+      "wait_momentum": -21.0,
+      "confidence": 0.672,
       "confidence_label": "Moderate",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 52,
       "vahi_median_cat123_mins": 6,
       "vahi_median_cat45_mins": 6,
-      "color": "amber",
-      "heartbeat_age_mins": 0.5,
-      "strain_index": 0.91,
-      "last_updated_display": "~22:00",
+      "color": "green",
+      "heartbeat_age_mins": 0.4,
+      "strain_index": 0.529,
+      "last_updated_display": "~22:15",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 22.1,
+      "recent_accuracy": 32.3,
       "recent_accuracy_trend": [
         0.0,
-        0.0,
-        0.0
+        52.6,
+        70.6
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "22:00",
-        "scrape_timestamp": "2026-11-29T11:00:05Z"
+        "last_portal_update": "22:15",
+        "scrape_timestamp": "2026-11-29T11:15:05Z"
       }
     },
     {
       "site": "Maroondah Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-11-29T11:00:05Z",
-      "waiting_count": 19,
-      "treating_count": 28,
+      "latest_obs_utc": "2026-11-29T11:15:05Z",
+      "waiting_count": 22,
+      "treating_count": 26,
       "current_wait_min": 18.0,
-      "max_wait_min": 221,
-      "predicted_wait_min": 23.0,
-      "wait_momentum": -11.0,
-      "confidence": 0.693,
-      "confidence_label": "Moderate",
+      "max_wait_min": 242,
+      "predicted_wait_min": 22.2,
+      "wait_momentum": 0.0,
+      "confidence": 0.803,
+      "confidence_label": "High",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 62,
       "vahi_median_cat123_mins": 7,
       "vahi_median_cat45_mins": 8,
       "color": "green",
-      "heartbeat_age_mins": 0.5,
-      "strain_index": 0.371,
-      "last_updated_display": "~22:00",
+      "heartbeat_age_mins": 0.4,
+      "strain_index": 0.358,
+      "last_updated_display": "~22:15",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 45.0,
+      "recent_accuracy": 43.3,
       "recent_accuracy_trend": [
-        49.7,
         39.0,
-        85.5
+        62.2,
+        58.3
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "22:00",
-        "scrape_timestamp": "2026-11-29T11:00:05Z"
+        "last_portal_update": "22:15",
+        "scrape_timestamp": "2026-11-29T11:15:05Z"
       }
     },
     {
       "site": "Box Hill Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-11-29T11:00:05Z",
-      "waiting_count": 12,
+      "latest_obs_utc": "2026-11-29T11:15:05Z",
+      "waiting_count": 11,
       "treating_count": 40,
-      "current_wait_min": 25.0,
-      "max_wait_min": 185,
-      "predicted_wait_min": 28.6,
+      "current_wait_min": 36.0,
+      "max_wait_min": 191,
+      "predicted_wait_min": 36.1,
       "wait_momentum": 11.0,
       "confidence": 0.665,
       "confidence_label": "Moderate",
@@ -92,22 +92,22 @@
       "vahi_median_cat123_mins": 6,
       "vahi_median_cat45_mins": 6,
       "color": "amber",
-      "heartbeat_age_mins": 0.5,
-      "strain_index": 0.321,
-      "last_updated_display": "~22:00",
+      "heartbeat_age_mins": 0.4,
+      "strain_index": 0.406,
+      "last_updated_display": "~22:15",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 47.7,
+      "recent_accuracy": 54.3,
       "recent_accuracy_trend": [
-        86.5,
         44.3,
-        0.0
+        83.2,
+        88.0
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "22:00",
-        "scrape_timestamp": "2026-11-29T11:00:05Z"
+        "last_portal_update": "22:15",
+        "scrape_timestamp": "2026-11-29T11:15:05Z"
       }
     },
     {
@@ -127,7 +127,7 @@
       "vahi_median_cat123_mins": 9,
       "vahi_median_cat45_mins": 10,
       "color": "amber",
-      "heartbeat_age_mins": 120.5,
+      "heartbeat_age_mins": 135.4,
       "strain_index": 1.487,
       "last_updated_display": "^Last Updated: 29 Nov 26 19:41",
       "scraper_sync_mins": 0,
@@ -138,7 +138,7 @@
         73.6
       ],
       "metadata": {
-        "cache_lag_minutes": 139,
+        "cache_lag_minutes": 154,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "29 Nov 26 19:41",
@@ -148,7 +148,7 @@
         "waiting": 8,
         "treating": 5,
         "wait_str": "0 hr 56 min - 1 hr 46 min ",
-        "heartbeat_age_mins": 0.5
+        "heartbeat_age_mins": 0.4
       }
     },
     {
@@ -168,7 +168,7 @@
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
       "color": "green",
-      "heartbeat_age_mins": 120.5,
+      "heartbeat_age_mins": 135.4,
       "strain_index": 0.784,
       "last_updated_display": "^Last Updated: 29 Nov 26 19:41",
       "scraper_sync_mins": 0,
@@ -179,7 +179,7 @@
         22.5
       ],
       "metadata": {
-        "cache_lag_minutes": 139,
+        "cache_lag_minutes": 154,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "29 Nov 26 19:41",
@@ -189,7 +189,7 @@
         "waiting": 4,
         "treating": 22,
         "wait_str": "0 hr 18 min - 2 hr 23 min ",
-        "heartbeat_age_mins": 0.5
+        "heartbeat_age_mins": 0.4
       }
     },
     {
@@ -209,7 +209,7 @@
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
       "color": "amber",
-      "heartbeat_age_mins": 120.5,
+      "heartbeat_age_mins": 135.4,
       "strain_index": 1.91,
       "last_updated_display": "^Last Updated: 29 Nov 26 19:41",
       "scraper_sync_mins": 0,
@@ -220,7 +220,7 @@
         42.6
       ],
       "metadata": {
-        "cache_lag_minutes": 139,
+        "cache_lag_minutes": 154,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "29 Nov 26 19:41",
@@ -244,19 +244,19 @@
       "vahi_median_cat123_mins": 18,
       "vahi_median_cat45_mins": 36,
       "color": "amber",
-      "heartbeat_age_mins": 0.5,
+      "heartbeat_age_mins": 15.4,
       "strain_index": 0.448,
       "last_updated_display": "~22:00",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 85.5,
+      "recent_accuracy": 85.4,
       "recent_accuracy_trend": [
         77.5,
         90.8,
-        92.1
+        90.0
       ],
       "metadata": {
-        "cache_lag_minutes": 0,
-        "fidelity_status": "SYNCED",
+        "cache_lag_minutes": 15,
+        "fidelity_status": "API_LEAD_ACTIVE",
         "is_stale": false,
         "last_portal_update": "10:00pm on 29 November 2026",
         "scrape_timestamp": "2026-11-29T11:00:05Z"
@@ -266,13 +266,13 @@
   "status_sites": [
     {
       "site": "Royal Childrens Hospital",
-      "scrape_timestamp_utc": "2026-11-29T11:00:05Z",
-      "heartbeat_age_mins": 0.5,
-      "reported_wait_str": "Busy: 154.033",
+      "scrape_timestamp_utc": "2026-11-29T11:15:05Z",
+      "heartbeat_age_mins": 0.4,
+      "reported_wait_str": "Busy: 126.083",
       "busy_label": null,
-      "busy_index": 154.033,
-      "fidelity_status": "API_LEAD_ACTIVE",
-      "last_portal_update": "29 Nov 2026 21:01:42 +AEST"
+      "busy_index": 126.083,
+      "fidelity_status": "SYNCED",
+      "last_portal_update": "29 Nov 2026 22:01:46 +AEST"
     }
   ],
   "ui_thresholds": {
