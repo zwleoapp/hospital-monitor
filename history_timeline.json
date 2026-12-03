@@ -1,68 +1,7 @@
 {
-  "generated_utc": "2026-12-03T03:31:16Z",
+  "generated_utc": "2026-12-03T03:46:13Z",
   "history_hours": 3.0,
   "snapshots": [
-    {
-      "bucket_utc": "2026-12-03T00:45:00Z",
-      "sites": [
-        {
-          "site": "Angliss Hospital",
-          "timestamp_utc": "2026-12-03T00:45:05Z",
-          "current_wait_min": 5.0,
-          "max_wait_min": 93,
-          "waiting_count": 4,
-          "treating_count": 9,
-          "wait_momentum": 0.0,
-          "predicted_wait_min": 9.1,
-          "confidence": 0.882,
-          "confidence_label": "High",
-          "forecast_accuracy": 75.8,
-          "actual_60m_wait_min": 12.0
-        },
-        {
-          "site": "Box Hill Hospital",
-          "timestamp_utc": "2026-12-03T00:45:05Z",
-          "current_wait_min": 11.0,
-          "max_wait_min": 182,
-          "waiting_count": 24,
-          "treating_count": 56,
-          "wait_momentum": 0.0,
-          "predicted_wait_min": 21.8,
-          "confidence": 0.775,
-          "confidence_label": "High",
-          "forecast_accuracy": 18.3,
-          "actual_60m_wait_min": 12.0
-        },
-        {
-          "site": "Maroondah Hospital",
-          "timestamp_utc": "2026-12-03T00:45:05Z",
-          "current_wait_min": 12.0,
-          "max_wait_min": 106,
-          "waiting_count": 1,
-          "treating_count": 26,
-          "wait_momentum": -5.0,
-          "predicted_wait_min": 15.9,
-          "confidence": 0.753,
-          "confidence_label": "High",
-          "forecast_accuracy": 0.0,
-          "actual_60m_wait_min": 7.0
-        },
-        {
-          "site": "Royal Melbourne Hospital",
-          "timestamp_utc": "2026-12-03T00:45:05Z",
-          "current_wait_min": 91.0,
-          "max_wait_min": 169,
-          "waiting_count": 21,
-          "treating_count": 54,
-          "wait_momentum": 12.5,
-          "predicted_wait_min": 95.2,
-          "confidence": 0.713,
-          "confidence_label": "High",
-          "forecast_accuracy": 88.0,
-          "actual_60m_wait_min": 85.0
-        }
-      ]
-    },
     {
       "bucket_utc": "2026-12-03T01:00:00Z",
       "sites": [
@@ -873,8 +812,8 @@
           "predicted_wait_min": 40.0,
           "confidence": 0.787,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 82.4,
+          "actual_60m_wait_min": 34.0
         },
         {
           "site": "Dandenong Hospital",
@@ -887,8 +826,8 @@
           "predicted_wait_min": 33.1,
           "confidence": 0.843,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 93.2,
+          "actual_60m_wait_min": 31.0
         },
         {
           "site": "Maroondah Hospital",
@@ -915,8 +854,8 @@
           "predicted_wait_min": 41.8,
           "confidence": 0.665,
           "confidence_label": "Moderate",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 88.9,
+          "actual_60m_wait_min": 47.0
         },
         {
           "site": "Royal Melbourne Hospital",
@@ -1120,6 +1059,53 @@
           "wait_momentum": -1.5,
           "predicted_wait_min": 71.4,
           "confidence": 0.823,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        }
+      ]
+    },
+    {
+      "bucket_utc": "2026-12-03T03:45:00Z",
+      "sites": [
+        {
+          "site": "Casey Hospital",
+          "timestamp_utc": "2026-12-03T03:45:05Z",
+          "current_wait_min": 34.0,
+          "max_wait_min": 164,
+          "waiting_count": 29,
+          "treating_count": 60,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 39.7,
+          "confidence": 0.797,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Dandenong Hospital",
+          "timestamp_utc": "2026-12-03T03:45:05Z",
+          "current_wait_min": 31.0,
+          "max_wait_min": 121,
+          "waiting_count": 12,
+          "treating_count": 65,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 38.3,
+          "confidence": 0.743,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Monash Medical Centre - Clayton",
+          "timestamp_utc": "2026-12-03T03:45:05Z",
+          "current_wait_min": 47.0,
+          "max_wait_min": 169,
+          "waiting_count": 28,
+          "treating_count": 70,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 41.8,
+          "confidence": 0.746,
           "confidence_label": "High",
           "forecast_accuracy": null,
           "actual_60m_wait_min": null
