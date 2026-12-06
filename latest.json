@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_utc": "2026-12-06T10:30:28Z",
+  "generated_utc": "2026-12-06T10:45:35Z",
   "horizon_min": 60,
   "vahi_p90_all_mins": 89,
   "vahi_qly_label": "Q4 2026",
@@ -8,11 +8,11 @@
     {
       "site": "Angliss Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-12-06T10:30:01Z",
-      "waiting_count": 14,
+      "latest_obs_utc": "2026-12-06T10:45:05Z",
+      "waiting_count": 13,
       "treating_count": 13,
       "current_wait_min": 14.0,
-      "max_wait_min": 219,
+      "max_wait_min": 225,
       "predicted_wait_min": 18.4,
       "wait_momentum": 0.0,
       "confidence": 0.882,
@@ -24,90 +24,90 @@
       "color": "green",
       "heartbeat_age_mins": 0.5,
       "strain_index": 0.354,
-      "last_updated_display": "~21:30",
-      "scraper_sync_mins": 0,
-      "recent_accuracy": 48.2,
+      "last_updated_display": "~21:45",
+      "scraper_sync_mins": 1,
+      "recent_accuracy": 44.8,
       "recent_accuracy_trend": [
-        70.7,
         67.9,
-        72.9
+        72.9,
+        57.9
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "21:30",
-        "scrape_timestamp": "2026-12-06T10:30:01Z"
+        "last_portal_update": "21:45",
+        "scrape_timestamp": "2026-12-06T10:45:05Z"
       }
     },
     {
       "site": "Maroondah Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-12-06T10:30:01Z",
-      "waiting_count": 13,
-      "treating_count": 35,
-      "current_wait_min": 10.0,
-      "max_wait_min": 197,
-      "predicted_wait_min": 17.2,
-      "wait_momentum": 1.0,
-      "confidence": 0.793,
+      "latest_obs_utc": "2026-12-06T10:45:05Z",
+      "waiting_count": 15,
+      "treating_count": 33,
+      "current_wait_min": 15.0,
+      "max_wait_min": 210,
+      "predicted_wait_min": 21.0,
+      "wait_momentum": 5.0,
+      "confidence": 0.753,
       "confidence_label": "High",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 62,
       "vahi_median_cat123_mins": 7,
       "vahi_median_cat45_mins": 8,
-      "color": "green",
+      "color": "amber",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 0.277,
-      "last_updated_display": "~21:30",
-      "scraper_sync_mins": 0,
-      "recent_accuracy": 41.5,
+      "strain_index": 0.339,
+      "last_updated_display": "~21:45",
+      "scraper_sync_mins": 1,
+      "recent_accuracy": 44.1,
       "recent_accuracy_trend": [
-        56.9,
         0.0,
-        0.0
+        0.0,
+        31.0
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "21:30",
-        "scrape_timestamp": "2026-12-06T10:30:01Z"
+        "last_portal_update": "21:45",
+        "scrape_timestamp": "2026-12-06T10:45:05Z"
       }
     },
     {
       "site": "Box Hill Hospital",
       "network": "Eastern Health",
-      "latest_obs_utc": "2026-12-06T10:30:01Z",
-      "waiting_count": 29,
-      "treating_count": 44,
-      "current_wait_min": 12.0,
-      "max_wait_min": 215,
-      "predicted_wait_min": 19.6,
-      "wait_momentum": 0.0,
-      "confidence": 0.775,
-      "confidence_label": "High",
+      "latest_obs_utc": "2026-12-06T10:45:05Z",
+      "waiting_count": 26,
+      "treating_count": 42,
+      "current_wait_min": 27.0,
+      "max_wait_min": 228,
+      "predicted_wait_min": 30.9,
+      "wait_momentum": 14.9,
+      "confidence": 0.626,
+      "confidence_label": "Moderate",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 89,
       "vahi_median_cat123_mins": 6,
       "vahi_median_cat45_mins": 6,
-      "color": "green",
+      "color": "amber",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 0.22,
-      "last_updated_display": "~21:30",
-      "scraper_sync_mins": 0,
-      "recent_accuracy": 48.1,
+      "strain_index": 0.347,
+      "last_updated_display": "~21:45",
+      "scraper_sync_mins": 1,
+      "recent_accuracy": 45.0,
       "recent_accuracy_trend": [
-        2.5,
         3.3,
-        0.8
+        0.8,
+        50.8
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "21:30",
-        "scrape_timestamp": "2026-12-06T10:30:01Z"
+        "last_portal_update": "21:45",
+        "scrape_timestamp": "2026-12-06T10:45:05Z"
       }
     },
     {
@@ -127,10 +127,10 @@
       "vahi_median_cat123_mins": 9,
       "vahi_median_cat45_mins": 10,
       "color": "amber",
-      "heartbeat_age_mins": 75.4,
+      "heartbeat_age_mins": 90.5,
       "strain_index": 1.26,
       "last_updated_display": "^Last Updated: 06 Dec 26 19:56",
-      "scraper_sync_mins": 0,
+      "scraper_sync_mins": 1,
       "recent_accuracy": 88.3,
       "recent_accuracy_trend": [
         93.6,
@@ -138,7 +138,7 @@
         98.5
       ],
       "metadata": {
-        "cache_lag_minutes": 94,
+        "cache_lag_minutes": 109,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "06 Dec 26 19:56",
@@ -168,10 +168,10 @@
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
       "color": "green",
-      "heartbeat_age_mins": 75.4,
+      "heartbeat_age_mins": 90.5,
       "strain_index": 0.906,
       "last_updated_display": "^Last Updated: 06 Dec 26 19:56",
-      "scraper_sync_mins": 0,
+      "scraper_sync_mins": 1,
       "recent_accuracy": 68.8,
       "recent_accuracy_trend": [
         25.4,
@@ -179,7 +179,7 @@
         71.7
       ],
       "metadata": {
-        "cache_lag_minutes": 94,
+        "cache_lag_minutes": 109,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "06 Dec 26 19:56",
@@ -209,10 +209,10 @@
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
       "color": "amber",
-      "heartbeat_age_mins": 75.4,
+      "heartbeat_age_mins": 90.5,
       "strain_index": 2.585,
       "last_updated_display": "^Last Updated: 06 Dec 26 19:56",
-      "scraper_sync_mins": 0,
+      "scraper_sync_mins": 1,
       "recent_accuracy": 75.9,
       "recent_accuracy_trend": [
         62.1,
@@ -220,7 +220,7 @@
         77.4
       ],
       "metadata": {
-        "cache_lag_minutes": 94,
+        "cache_lag_minutes": 109,
         "fidelity_status": "PORTAL_STALE_WARNING",
         "is_stale": true,
         "last_portal_update": "06 Dec 26 19:56",
@@ -230,43 +230,43 @@
     {
       "site": "Royal Melbourne Hospital",
       "network": "Melbourne Health",
-      "latest_obs_utc": "2026-12-06T10:30:01Z",
-      "waiting_count": 32,
-      "treating_count": 36,
-      "current_wait_min": 135.0,
-      "max_wait_min": 287,
-      "predicted_wait_min": 120.8,
-      "wait_momentum": 1.0,
-      "confidence": 0.798,
-      "confidence_label": "High",
+      "latest_obs_utc": "2026-12-06T10:45:05Z",
+      "waiting_count": 38,
+      "treating_count": 35,
+      "current_wait_min": 147.0,
+      "max_wait_min": 305,
+      "predicted_wait_min": 127.5,
+      "wait_momentum": 11.9,
+      "confidence": 0.668,
+      "confidence_label": "Moderate",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 117,
       "vahi_median_cat123_mins": 18,
       "vahi_median_cat45_mins": 36,
       "color": "red",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 1.032,
-      "last_updated_display": "~21:15",
-      "scraper_sync_mins": 0,
+      "strain_index": 1.09,
+      "last_updated_display": "~21:45",
+      "scraper_sync_mins": 1,
       "recent_accuracy": 77.0,
       "recent_accuracy_trend": [
         68.9,
         73.4,
-        68.5
+        68.0
       ],
       "metadata": {
-        "cache_lag_minutes": 15,
-        "fidelity_status": "API_LEAD_ACTIVE",
+        "cache_lag_minutes": 0,
+        "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "9:15pm on 06 December 2026",
-        "scrape_timestamp": "2026-12-06T10:30:01Z"
+        "last_portal_update": "9:45pm on 06 December 2026",
+        "scrape_timestamp": "2026-12-06T10:45:05Z"
       }
     }
   ],
   "status_sites": [
     {
       "site": "Royal Childrens Hospital",
-      "scrape_timestamp_utc": "2026-12-06T10:30:01Z",
+      "scrape_timestamp_utc": "2026-12-06T10:45:05Z",
       "heartbeat_age_mins": 0.5,
       "reported_wait_str": "",
       "busy_label": null,
