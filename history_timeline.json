@@ -1,26 +1,7 @@
 {
-  "generated_utc": "2026-12-09T06:31:18Z",
+  "generated_utc": "2026-12-09T06:46:17Z",
   "history_hours": 3.0,
   "snapshots": [
-    {
-      "bucket_utc": "2026-12-09T03:45:00Z",
-      "sites": [
-        {
-          "site": "Royal Melbourne Hospital",
-          "timestamp_utc": "2026-12-09T03:45:06Z",
-          "current_wait_min": 89.0,
-          "max_wait_min": 155,
-          "waiting_count": 39,
-          "treating_count": 38,
-          "wait_momentum": 7.0,
-          "predicted_wait_min": 86.0,
-          "confidence": 0.768,
-          "confidence_label": "High",
-          "forecast_accuracy": 87.8,
-          "actual_60m_wait_min": 98.0
-        }
-      ]
-    },
     {
       "bucket_utc": "2026-12-09T04:00:00Z",
       "sites": [
@@ -233,8 +214,8 @@
           "predicted_wait_min": 51.9,
           "confidence": 0.692,
           "confidence_label": "Moderate",
-          "forecast_accuracy": 89.5,
-          "actual_60m_wait_min": 58.0
+          "forecast_accuracy": 81.1,
+          "actual_60m_wait_min": 64.0
         },
         {
           "site": "Dandenong Hospital",
@@ -294,8 +275,8 @@
           "predicted_wait_min": 56.4,
           "confidence": 0.547,
           "confidence_label": "Moderate",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 88.1,
+          "actual_60m_wait_min": 64.0
         },
         {
           "site": "Dandenong Hospital",
@@ -308,8 +289,8 @@
           "predicted_wait_min": 53.2,
           "confidence": 0.613,
           "confidence_label": "Moderate",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 38.8,
+          "actual_60m_wait_min": 33.0
         },
         {
           "site": "Monash Medical Centre - Clayton",
@@ -322,8 +303,8 @@
           "predicted_wait_min": 32.9,
           "confidence": 0.729,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 78.1,
+          "actual_60m_wait_min": 27.0
         }
       ]
     },
@@ -444,6 +425,53 @@
           "predicted_wait_min": 70.2,
           "confidence": 0.587,
           "confidence_label": "Moderate",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        }
+      ]
+    },
+    {
+      "bucket_utc": "2026-12-09T06:45:00Z",
+      "sites": [
+        {
+          "site": "Casey Hospital",
+          "timestamp_utc": "2026-12-09T06:45:08Z",
+          "current_wait_min": 64.0,
+          "max_wait_min": 226,
+          "waiting_count": 10,
+          "treating_count": 61,
+          "wait_momentum": 6.0,
+          "predicted_wait_min": 58.5,
+          "confidence": 0.564,
+          "confidence_label": "Moderate",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Dandenong Hospital",
+          "timestamp_utc": "2026-12-09T06:45:08Z",
+          "current_wait_min": 33.0,
+          "max_wait_min": 169,
+          "waiting_count": 25,
+          "treating_count": 82,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 45.0,
+          "confidence": 0.723,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Monash Medical Centre - Clayton",
+          "timestamp_utc": "2026-12-09T06:45:08Z",
+          "current_wait_min": 27.0,
+          "max_wait_min": 37,
+          "waiting_count": 7,
+          "treating_count": 85,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 34.8,
+          "confidence": 0.849,
+          "confidence_label": "High",
           "forecast_accuracy": null,
           "actual_60m_wait_min": null
         }
