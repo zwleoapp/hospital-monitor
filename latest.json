@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_utc": "2026-12-09T02:30:35Z",
+  "generated_utc": "2026-12-09T02:45:32Z",
   "horizon_min": 60,
   "vahi_p90_all_mins": 89,
   "vahi_qly_label": "Q4 2026",
@@ -22,21 +22,21 @@
       "vahi_median_cat123_mins": 6,
       "vahi_median_cat45_mins": 6,
       "color": "green",
-      "heartbeat_age_mins": 0.5,
+      "heartbeat_age_mins": 15.4,
       "strain_index": 0.488,
-      "last_updated_display": "~13:30",
+      "last_updated_display": "~13:45",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 55.7,
+      "recent_accuracy": 63.1,
       "recent_accuracy_trend": [
-        86.0,
         92.9,
-        94.2
+        94.2,
+        88.3
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "13:30",
+        "last_portal_update": "13:45",
         "scrape_timestamp": "2026-12-09T02:30:08Z"
       }
     },
@@ -57,21 +57,21 @@
       "vahi_median_cat123_mins": 7,
       "vahi_median_cat45_mins": 8,
       "color": "green",
-      "heartbeat_age_mins": 0.5,
+      "heartbeat_age_mins": 15.4,
       "strain_index": 0.247,
-      "last_updated_display": "~13:30",
+      "last_updated_display": "~13:45",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 46.5,
+      "recent_accuracy": 46.1,
       "recent_accuracy_trend": [
-        97.7,
         87.7,
-        98.5
+        98.5,
+        67.7
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "13:30",
+        "last_portal_update": "13:45",
         "scrape_timestamp": "2026-12-09T02:30:08Z"
       }
     },
@@ -92,76 +92,76 @@
       "vahi_median_cat123_mins": 6,
       "vahi_median_cat45_mins": 6,
       "color": "amber",
-      "heartbeat_age_mins": 0.5,
+      "heartbeat_age_mins": 15.4,
       "strain_index": 0.382,
-      "last_updated_display": "~13:30",
+      "last_updated_display": "~13:45",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 26.5,
+      "recent_accuracy": 33.1,
       "recent_accuracy_trend": [
         0.0,
-        0.0,
-        0.0
+        48.5,
+        31.5
       ],
       "metadata": {
         "cache_lag_minutes": 0,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "13:30",
+        "last_portal_update": "13:45",
         "scrape_timestamp": "2026-12-09T02:30:08Z"
       }
     },
     {
       "site": "Monash Medical Centre - Clayton",
       "network": "Monash Health",
-      "latest_obs_utc": "2026-12-09T02:30:08Z",
-      "waiting_count": 11,
-      "treating_count": 70,
-      "current_wait_min": 24.0,
-      "max_wait_min": 76,
+      "latest_obs_utc": "2026-12-09T02:45:05Z",
+      "waiting_count": 14,
+      "treating_count": 68,
+      "current_wait_min": 23.0,
+      "max_wait_min": 90,
       "predicted_wait_min": 28.8,
-      "wait_momentum": 7.0,
-      "confidence": 0.779,
+      "wait_momentum": -1.0,
+      "confidence": 0.839,
       "confidence_label": "High",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 31,
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
-      "color": "amber",
+      "color": "green",
       "heartbeat_age_mins": 0.5,
       "strain_index": 0.929,
-      "last_updated_display": "^Last Updated: 09 Dec 26 13:26",
+      "last_updated_display": "^Last Updated: 09 Dec 26 13:41",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 77.1,
+      "recent_accuracy": 81.7,
       "recent_accuracy_trend": [
-        33.5,
         42.9,
-        46.5
+        91.2,
+        85.8
       ],
       "metadata": {
         "cache_lag_minutes": 4,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "09 Dec 26 13:26",
-        "scrape_timestamp": "2026-12-09T02:30:08Z"
+        "last_portal_update": "09 Dec 26 13:41",
+        "scrape_timestamp": "2026-12-09T02:45:05Z"
       },
       "paediatric": {
-        "waiting": 7,
-        "treating": 28,
-        "wait_str": "0 hr 31 min - 1 hr 24 min ",
+        "waiting": 5,
+        "treating": 29,
+        "wait_str": "0 hr 30 min - 1 hr 22 min ",
         "heartbeat_age_mins": 0.5
       }
     },
     {
       "site": "Casey Hospital",
       "network": "Monash Health",
-      "latest_obs_utc": "2026-12-09T02:30:08Z",
-      "waiting_count": 21,
-      "treating_count": 55,
+      "latest_obs_utc": "2026-12-09T02:45:05Z",
+      "waiting_count": 22,
+      "treating_count": 56,
       "current_wait_min": 49.0,
-      "max_wait_min": 185,
-      "predicted_wait_min": 47.6,
-      "wait_momentum": 3.0,
-      "confidence": 0.667,
+      "max_wait_min": 199,
+      "predicted_wait_min": 48.1,
+      "wait_momentum": 0.0,
+      "confidence": 0.697,
       "confidence_label": "Moderate",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 30,
@@ -169,104 +169,104 @@
       "vahi_median_cat45_mins": 10,
       "color": "amber",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 1.587,
-      "last_updated_display": "^Last Updated: 09 Dec 26 13:26",
+      "strain_index": 1.603,
+      "last_updated_display": "^Last Updated: 09 Dec 26 13:41",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 74.4,
+      "recent_accuracy": 74.8,
       "recent_accuracy_trend": [
-        77.0,
         81.5,
-        80.2
+        75.3,
+        75.3
       ],
       "metadata": {
         "cache_lag_minutes": 4,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "09 Dec 26 13:26",
-        "scrape_timestamp": "2026-12-09T02:30:08Z"
+        "last_portal_update": "09 Dec 26 13:41",
+        "scrape_timestamp": "2026-12-09T02:45:05Z"
       },
       "paediatric": {
         "waiting": 3,
-        "treating": 6,
-        "wait_str": "0 hr 32 min - 0 hr 51 min ",
+        "treating": 7,
+        "wait_str": "0 hr 26 min - 0 hr 32 min ",
         "heartbeat_age_mins": 0.5
       }
     },
     {
       "site": "Dandenong Hospital",
       "network": "Monash Health",
-      "latest_obs_utc": "2026-12-09T02:30:08Z",
+      "latest_obs_utc": "2026-12-09T02:45:05Z",
       "waiting_count": 21,
       "treating_count": 73,
-      "current_wait_min": 35.0,
-      "max_wait_min": 132,
-      "predicted_wait_min": 43.2,
-      "wait_momentum": 0.0,
-      "confidence": 0.703,
-      "confidence_label": "High",
+      "current_wait_min": 41.0,
+      "max_wait_min": 125,
+      "predicted_wait_min": 46.9,
+      "wait_momentum": 6.0,
+      "confidence": 0.593,
+      "confidence_label": "Moderate",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 20,
       "vahi_median_cat123_mins": 8,
       "vahi_median_cat45_mins": 9,
       "color": "amber",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 2.16,
-      "last_updated_display": "^Last Updated: 09 Dec 26 13:26",
+      "strain_index": 2.345,
+      "last_updated_display": "^Last Updated: 09 Dec 26 13:41",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 87.0,
+      "recent_accuracy": 85.3,
       "recent_accuracy_trend": [
-        72.6,
         73.4,
-        73.4
+        73.4,
+        72.3
       ],
       "metadata": {
         "cache_lag_minutes": 4,
         "fidelity_status": "SYNCED",
         "is_stale": false,
-        "last_portal_update": "09 Dec 26 13:26",
-        "scrape_timestamp": "2026-12-09T02:30:08Z"
+        "last_portal_update": "09 Dec 26 13:41",
+        "scrape_timestamp": "2026-12-09T02:45:05Z"
       }
     },
     {
       "site": "Royal Melbourne Hospital",
       "network": "Melbourne Health",
-      "latest_obs_utc": "2026-12-09T02:30:08Z",
-      "waiting_count": 32,
-      "treating_count": 44,
-      "current_wait_min": 71.0,
-      "max_wait_min": 139,
-      "predicted_wait_min": 79.1,
-      "wait_momentum": -14.9,
-      "confidence": 0.689,
-      "confidence_label": "Moderate",
+      "latest_obs_utc": "2026-12-09T02:45:05Z",
+      "waiting_count": 33,
+      "treating_count": 46,
+      "current_wait_min": 72.0,
+      "max_wait_min": 132,
+      "predicted_wait_min": 78.5,
+      "wait_momentum": 1.0,
+      "confidence": 0.828,
+      "confidence_label": "High",
       "ctx_source": "CARRY_FORWARD",
       "vahi_p90_mins": 117,
       "vahi_median_cat123_mins": 18,
       "vahi_median_cat45_mins": 36,
       "color": "red",
       "heartbeat_age_mins": 0.5,
-      "strain_index": 0.676,
-      "last_updated_display": "~13:15",
+      "strain_index": 0.671,
+      "last_updated_display": "~13:30",
       "scraper_sync_mins": 0,
-      "recent_accuracy": 65.4,
+      "recent_accuracy": 65.0,
       "recent_accuracy_trend": [
         92.7,
         98.6,
-        92.3
+        88.2
       ],
       "metadata": {
         "cache_lag_minutes": 15,
         "fidelity_status": "API_LEAD_ACTIVE",
         "is_stale": false,
-        "last_portal_update": "1:15pm on 09 December 2026",
-        "scrape_timestamp": "2026-12-09T02:30:08Z"
+        "last_portal_update": "1:30pm on 09 December 2026",
+        "scrape_timestamp": "2026-12-09T02:45:05Z"
       }
     }
   ],
   "status_sites": [
     {
       "site": "Royal Childrens Hospital",
-      "scrape_timestamp_utc": "2026-12-09T02:30:08Z",
+      "scrape_timestamp_utc": "2026-12-09T02:45:05Z",
       "heartbeat_age_mins": 0.5,
       "reported_wait_str": "Very Busy",
       "busy_label": "Very Busy",
