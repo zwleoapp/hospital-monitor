@@ -1,54 +1,7 @@
 {
-  "generated_utc": "2027-01-02T19:31:19Z",
+  "generated_utc": "2027-01-02T19:46:20Z",
   "history_hours": 3.0,
   "snapshots": [
-    {
-      "bucket_utc": "2027-01-02T16:45:00Z",
-      "sites": [
-        {
-          "site": "Angliss Hospital",
-          "timestamp_utc": "2027-01-02T16:45:02Z",
-          "current_wait_min": 23.0,
-          "max_wait_min": 121,
-          "waiting_count": 3,
-          "treating_count": 10,
-          "wait_momentum": 0.0,
-          "predicted_wait_min": 21.7,
-          "confidence": 0.882,
-          "confidence_label": "High",
-          "forecast_accuracy": 63.8,
-          "actual_60m_wait_min": 34.0
-        },
-        {
-          "site": "Box Hill Hospital",
-          "timestamp_utc": "2027-01-02T16:45:02Z",
-          "current_wait_min": 148.0,
-          "max_wait_min": 234,
-          "waiting_count": 21,
-          "treating_count": 29,
-          "wait_momentum": 102.0,
-          "predicted_wait_min": 119.4,
-          "confidence": 0.343,
-          "confidence_label": "Low",
-          "forecast_accuracy": 79.6,
-          "actual_60m_wait_min": 150.0
-        },
-        {
-          "site": "Maroondah Hospital",
-          "timestamp_utc": "2027-01-02T16:45:02Z",
-          "current_wait_min": 17.0,
-          "max_wait_min": 218,
-          "waiting_count": 9,
-          "treating_count": 21,
-          "wait_momentum": 0.0,
-          "predicted_wait_min": 20.2,
-          "confidence": 0.803,
-          "confidence_label": "High",
-          "forecast_accuracy": 16.4,
-          "actual_60m_wait_min": 11.0
-        }
-      ]
-    },
     {
       "bucket_utc": "2027-01-02T17:00:00Z",
       "sites": [
@@ -504,8 +457,8 @@
           "predicted_wait_min": 31.6,
           "confidence": 0.877,
           "confidence_label": "High",
-          "forecast_accuracy": 79.0,
-          "actual_60m_wait_min": 40.0
+          "forecast_accuracy": 77.1,
+          "actual_60m_wait_min": 41.0
         },
         {
           "site": "Box Hill Hospital",
@@ -518,8 +471,8 @@
           "predicted_wait_min": 16.4,
           "confidence": 0.775,
           "confidence_label": "High",
-          "forecast_accuracy": 73.8,
-          "actual_60m_wait_min": 13.0
+          "forecast_accuracy": 74.5,
+          "actual_60m_wait_min": 22.0
         },
         {
           "site": "Casey Hospital",
@@ -532,8 +485,8 @@
           "predicted_wait_min": 22.4,
           "confidence": 0.804,
           "confidence_label": "High",
-          "forecast_accuracy": 27.7,
-          "actual_60m_wait_min": 13.0
+          "forecast_accuracy": 49.8,
+          "actual_60m_wait_min": 45.0
         },
         {
           "site": "Dandenong Hospital",
@@ -579,8 +532,8 @@
           "predicted_wait_min": 28.7,
           "confidence": 0.842,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 70.0,
+          "actual_60m_wait_min": 41.0
         },
         {
           "site": "Casey Hospital",
@@ -593,8 +546,8 @@
           "predicted_wait_min": 22.6,
           "confidence": 0.824,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 50.2,
+          "actual_60m_wait_min": 45.0
         },
         {
           "site": "Dandenong Hospital",
@@ -607,8 +560,8 @@
           "predicted_wait_min": 29.1,
           "confidence": 0.493,
           "confidence_label": "Moderate",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 85.6,
+          "actual_60m_wait_min": 34.0
         },
         {
           "site": "Maroondah Hospital",
@@ -621,8 +574,8 @@
           "predicted_wait_min": 26.0,
           "confidence": 0.803,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 91.7,
+          "actual_60m_wait_min": 24.0
         },
         {
           "site": "Monash Medical Centre - Clayton",
@@ -635,8 +588,8 @@
           "predicted_wait_min": 22.0,
           "confidence": 0.849,
           "confidence_label": "High",
-          "forecast_accuracy": null,
-          "actual_60m_wait_min": null
+          "forecast_accuracy": 53.3,
+          "actual_60m_wait_min": 15.0
         }
       ]
     },
@@ -811,6 +764,95 @@
           "treating_count": 58,
           "wait_momentum": 0.0,
           "predicted_wait_min": 22.0,
+          "confidence": 0.849,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        }
+      ]
+    },
+    {
+      "bucket_utc": "2027-01-02T19:45:00Z",
+      "sites": [
+        {
+          "site": "Angliss Hospital",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 41.0,
+          "max_wait_min": 117,
+          "waiting_count": 1,
+          "treating_count": 8,
+          "wait_momentum": 1.0,
+          "predicted_wait_min": 30.7,
+          "confidence": 0.872,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Box Hill Hospital",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 22.0,
+          "max_wait_min": 192,
+          "waiting_count": 18,
+          "treating_count": 27,
+          "wait_momentum": 9.0,
+          "predicted_wait_min": 23.5,
+          "confidence": 0.685,
+          "confidence_label": "Moderate",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Casey Hospital",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 45.0,
+          "max_wait_min": 534,
+          "waiting_count": 15,
+          "treating_count": 43,
+          "wait_momentum": 32.0,
+          "predicted_wait_min": 40.2,
+          "confidence": 0.424,
+          "confidence_label": "Moderate",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Dandenong Hospital",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 34.0,
+          "max_wait_min": 533,
+          "waiting_count": 25,
+          "treating_count": 54,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 36.3,
+          "confidence": 0.713,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Maroondah Hospital",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 24.0,
+          "max_wait_min": 215,
+          "waiting_count": 14,
+          "treating_count": 21,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 25.9,
+          "confidence": 0.803,
+          "confidence_label": "High",
+          "forecast_accuracy": null,
+          "actual_60m_wait_min": null
+        },
+        {
+          "site": "Monash Medical Centre - Clayton",
+          "timestamp_utc": "2027-01-02T19:45:02Z",
+          "current_wait_min": 15.0,
+          "max_wait_min": 45,
+          "waiting_count": 0,
+          "treating_count": 59,
+          "wait_momentum": 0.0,
+          "predicted_wait_min": 22.3,
           "confidence": 0.849,
           "confidence_label": "High",
           "forecast_accuracy": null,
